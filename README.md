@@ -20,6 +20,12 @@ https://skillsenz.ai
 - Reference Architecture: https://skillsenz.ai/architecture/
 - Reference Registry: https://skillsenz.ai/registry/
 
+## Agent Skills / SKILL.md Compatibility
+
+OIP complements Agent Skills / SKILL.md. SKILL.md packages agent-usable capabilities. OIP adds outcome identity, evidence, trust, provenance, licensing, and accountability around those capabilities. OIP should reference or export validated SKILL.md packages rather than replacing them.
+
+Future adapter: skill_md_export.v1.
+
 ## Agent-Facing Resources
 
 - Capability document: https://skillsenz.ai/.well-known/oip.json

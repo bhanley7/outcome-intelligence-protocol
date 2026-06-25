@@ -16,6 +16,14 @@
 
 ---
 
+## Agent Skills / SKILL.md compatibility
+
+OIP complements Agent Skills / SKILL.md. SKILL.md packages agent-usable capabilities. OIP adds outcome identity, evidence, trust, provenance, licensing, and accountability around those capabilities. OIP should reference or export validated SKILL.md packages rather than replacing them.
+
+Future adapter: skill_md_export.v1.
+
+---
+
 ## 0. Pick your role
 
 What you build depends on which actor you are. Most teams implement one or two of these.
