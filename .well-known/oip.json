@@ -1,0 +1,27 @@
+{
+  "protocol": "oip",
+  "version": "1.0",
+  "status": "public_review_draft",
+  "registry": {
+    "name": "SkillSenz",
+    "host": "skillsenz.ai",
+    "role": "reference_registry",
+    "reference_implementation_by": "DeepSenz",
+    "mode": "read_only_preview"
+  },
+  "score_version": "trustsenz.score.v1",
+  "endpoints": {
+    "outcomes": "/v1/outcomes/index.json",
+    "openapi": "/openapi.json",
+    "llms": "/llms.txt",
+    "specification_markdown": "/v1/spec/oip-specification-v1.0.md",
+    "reference_architecture_markdown": "/v1/spec/oip-reference-architecture-v0.1.md",
+    "developer_guide_markdown": "/v1/spec/oip-developer-guide-v0.1.md"
+  },
+  "license_types": ["free_preview", "one_time"],
+  "compatibility": {
+    "complements": ["a2a", "mcp", "skill_md", "acp_ucp", "apple_app_intents"],
+    "replaces": []
+  },
+  "notes": "Public Review Draft. This reference registry indexes a single example object and is read-only. OIP is an open protocol; DeepSenz builds the reference implementation. Exact trust-scoring weights and the DeepSenz extension profile are not part of this public preview."
+}

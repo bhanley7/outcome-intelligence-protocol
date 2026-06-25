@@ -1,0 +1,87 @@
+{
+  "schema_version": "oip.outcome-manifest.v1",
+  "status": "public_review_draft",
+  "outcome_id": "oi:travel_genie.danang_focus_session",
+  "manifest_id": "mf_3d7e0a91c2b46f58",
+  "display_name": "Travel Genie — Da Nang Focus Session",
+  "short_description": "Guides a remote worker through one deep-work session in Da Nang: lock the target, confirm preconditions, capture an honest outcome.",
+  "long_description": "An Outcome Intelligence object that models the principal's current state (wants to finish one piece of work, away from home) versus the desired state (a completed deep-work session) and guides them gap-by-gap. It locks the work target, confirms preconditions (gear, outlet access, battery runway), stays silent during the session, and captures an honest verdict at wrap-up. Built from one verified first-party journey with a clean sensor-plus-self-report evidence chain.",
+  "domain": "focus_session",
+  "outcome_type": "focus_session",
+  "publisher": {
+    "publisher_id": "pub:deepsenz",
+    "display_name": "DeepSenz",
+    "identity_status": "first_party_verified"
+  },
+  "version": "1.0.0",
+  "lifecycle_status": "active",
+  "package_refs": [
+    {
+      "package_id": "pkg:cap.travel_genie.danang_focus_session.v1",
+      "package_type": "cap",
+      "format": "deepsenz.experience-capsule.v2",
+      "content_hash": "sha256:placeholder-preview-not-a-real-package",
+      "host": "deepsenz",
+      "access": "license_required"
+    }
+  ],
+  "install_refs": [
+    {
+      "for_package": "pkg:cap.travel_genie.danang_focus_session.v1",
+      "runtime": "mysenz",
+      "method": "capsule_install",
+      "requires_license": true
+    }
+  ],
+  "compatibility": {
+    "runtimes": ["mysenz"],
+    "standards": {
+      "mcp": { "supported": true },
+      "a2a": { "supported": true },
+      "skill_md": { "supported": true },
+      "apple_app_intents": { "supported": false, "reason": "not_applicable_v1" }
+    }
+  },
+  "trust": {
+    "trust_ref": "/v1/outcomes/travel-genie-danang-focus-session/trust.json",
+    "overall_trust_score": 72,
+    "trust_band": "Promising",
+    "confidence_score": 76,
+    "sample_size_warning": true,
+    "score_version": "trustsenz.score.v1"
+  },
+  "provenance": {
+    "source_refs": [
+      { "kind": "journey_evidence", "ref": "execution_record:er_danang_focus_run1" }
+    ],
+    "derived_from_outcome_id": null,
+    "unknowns": [
+      { "field": "provenance.third_party_corroboration", "reason": "no_evidence_yet" }
+    ]
+  },
+  "freshness": {
+    "freshness_date": "2026-06-08",
+    "expires_date": "2026-09-08",
+    "freshness_score": 0.74
+  },
+  "license": {
+    "license_types": ["free_preview", "one_time"],
+    "default_license_type": "one_time"
+  },
+  "pricing": {
+    "model": "one_time",
+    "amount": 19.0,
+    "currency": "USD",
+    "free_preview": true
+  },
+  "dependencies": [],
+  "created_at": "2026-06-09T12:00:00Z",
+  "updated_at": "2026-06-09T12:00:00Z",
+  "links": {
+    "manifest_json": "/v1/outcomes/travel-genie-danang-focus-session.json",
+    "trust_json": "/v1/outcomes/travel-genie-danang-focus-session/trust.json",
+    "human_page": "/registry/"
+  },
+  "notes": "Public Review Draft example object. Hashes and package URIs are placeholders for preview only.",
+  "unknowns": []
+}

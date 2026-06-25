@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use the Outcome Intelligence Protocol, please cite this repository and the canonical website."
+title: "Outcome Intelligence Protocol"
+version: "1.0-public-review-draft"
+date-released: "2026-06-25"
+url: "https://skillsenz.ai"
+license: "Apache-2.0"
+authors:
+  - family-names: "Hanley"
+    given-names: "Brian"
+preferred-citation:
+  type: generic
+  title: "Outcome Intelligence Protocol v1.0 Public Review Draft"
+  url: "https://skillsenz.ai/spec/v1.0/"
+  year: 2026

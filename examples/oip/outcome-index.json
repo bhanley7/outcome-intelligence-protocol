@@ -1,0 +1,29 @@
+{
+  "schema_version": "oip.outcome-list.v1",
+  "status": "public_review_draft",
+  "score_version": "trustsenz.score.v1",
+  "count": 1,
+  "outcomes": [
+    {
+      "outcome_id": "oi:travel_genie.danang_focus_session",
+      "display_name": "Travel Genie — Da Nang Focus Session",
+      "domain": "focus_session",
+      "outcome_type": "focus_session",
+      "publisher": "DeepSenz (first_party_verified)",
+      "version": "1.0.0",
+      "lifecycle_status": "active",
+      "trust": {
+        "overall_trust_score": 72,
+        "trust_band": "Promising",
+        "confidence_score": 76,
+        "sample_size_warning": true,
+        "journey_count": 1
+      },
+      "links": {
+        "manifest": "/v1/outcomes/travel-genie-danang-focus-session.json",
+        "trust": "/v1/outcomes/travel-genie-danang-focus-session/trust.json",
+        "human": "/registry/"
+      }
+    }
+  ]
+}
